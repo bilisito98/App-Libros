@@ -14,7 +14,7 @@ PostgreSQL = 15
 3\. Instrucciones de instalación:
 
 • Clonar repo
-git clone 
+git clone https://github.com/bilisito98/App-Libros
 cd App-Libros/backend
 
 • Copiar .env.example → .env y configurar DB
@@ -116,7 +116,5 @@ Con estas medidas —paginación, índices, precálculo, caché y escalabilidad 
 
 9\. Nota: branch evaluado y commit final.
 
-
-
-
+Commit_README.md
 
