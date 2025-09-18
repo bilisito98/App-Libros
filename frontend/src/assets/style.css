@@ -1,0 +1,118 @@
+/* --- Reset básico --- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f4f6;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1f2937;
+    line-height: 1.5;
+}
+
+/* --- Contenedor principal --- */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- Encabezado --- */
+header {
+    text-align: center;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #e5e7eb;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #2563eb;
+    margin: 0;
+}
+
+/* --- Secciones (cards) --- */
+section {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    color: #111827;
+    border-left: 5px solid #2563eb;
+    padding-left: 10px;
+}
+
+/* --- Formularios --- */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+    outline: none;
+}
+
+/* --- Botones --- */
+button {
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Botón secundario */
+button.secondary {
+    background: #6b7280;
+}
+
+button.secondary:hover {
+    background: #4b5563;
+}
+
+/* Botón de éxito */
+button.success {
+    background: #16a34a;
+}
+
+button.success:hover {
+    background: #15803d;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-top: 20px;
+}
